@@ -1,0 +1,75 @@
+AIRSIGHT — FINAL APPLICATION ACCEPTANCE TEST REPORT
+==================================================
+
+Test Date: 2026-12-12
+Application: AirSight
+Model: Primary CatBoost (M10)
+Testing Environment: Windows, Python 3.13, Streamlit
+Testing Method: Manual end-to-end acceptance testing
+Test Execution: Project developer
+
+1. HISTORICAL REPLAY
+--------------------------------------------------
+AT01 - Reference prediction is Excellent: PASS
+AT02 - Maximum model probability is 99.59%: PASS
+AT03 - Forecast target is 13:00: PASS
+AT04 - Actual outcome comparison works: PASS
+
+2. EXPERIMENTAL LIVE FORECAST
+--------------------------------------------------
+AT05 - Updated API retrieval works: PASS
+AT06 - Prediction and six probabilities appear: PASS
+AT07 - Beijing clock and countdown work: PASS
+AT08 - Auto Forecast generates a new hourly prediction: PASS
+AT09 - Expired forecast disappears with Auto Forecast OFF: PASS
+AT10 - Station and mode changes clear previous results: PASS
+
+3. FAILURE HANDLING AND RECOVERY
+--------------------------------------------------
+AT11 - Network failure displays an error without crashing: PASS
+AT12 - Previous prediction is cleared after failure: PASS
+AT13 - Forecast works after reconnecting internet: PASS
+
+4. SCIENTIFIC PRESENTATION
+--------------------------------------------------
+AT14 - Live data is identified as model-derived estimates: PASS
+AT15 - Uncalibrated probability warning is visible: PASS
+AT16 - Not official AQI and live accuracy limitations are visible: PASS
+
+5. FINAL ACCEPTANCE SUMMARY
+--------------------------------------------------
+Total Acceptance Tests: 16
+Passed: 16
+Failed: 0
+Pass Rate: 100%
+
+6. AUTOMATED REGRESSION TEST SUMMARY
+--------------------------------------------------
+Historical Application Tests: 14/14 PASS
+Live Data Service Tests: 27/27 PASS
+Total Automated Tests: 41
+Passed: 41
+Failed: 0
+Execution Time: 6.361 seconds
+Process Exit Code: 0
+
+Automated Testing Evidence:
+tests/final_automated_test_results.txt
+
+7. SCIENTIFIC LIMITATIONS
+--------------------------------------------------
+- Live inputs are model-derived Open-Meteo estimates.
+- Live forecasting accuracy has not been independently validated.
+- Model probabilities are uncalibrated.
+- Sudden pollution onset detection remains limited.
+- Predicted categories are not official AQI categories.
+- The historical chronological holdout was previously evaluated.
+- Automatic forecasting requires an active application session.
+- Functional test success does not establish prediction accuracy.
+
+FINAL VERDICT:
+PASS WITH SCIENTIFIC LIMITATIONS
+
+The application satisfies the tested functional requirements
+for a university machine learning research prototype.
+It is not validated as a production public health forecasting system.

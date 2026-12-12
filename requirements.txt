@@ -1,0 +1,9 @@
+
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+catboost==1.2.10
+joblib==1.6.0
+scikit-learn==1.6.1
+streamlit==1.68.0
+plotly==7.2.0

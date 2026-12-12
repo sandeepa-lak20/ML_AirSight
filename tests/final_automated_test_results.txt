@@ -1,0 +1,48 @@
+2026-12-12 09:29:28.035 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-12 09:29:29.586 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+test_01_dataset_integrity (test_application.TestAirSightApplication.test_01_dataset_integrity) ... ok
+test_02_reference_forecast (test_application.TestAirSightApplication.test_02_reference_forecast) ... ok
+test_03_probability_distribution (test_application.TestAirSightApplication.test_03_probability_distribution) ... ok
+test_04_causal_observation_window (test_application.TestAirSightApplication.test_04_causal_observation_window) ... ok
+test_05_future_data_isolation (test_application.TestAirSightApplication.test_05_future_data_isolation) ... ok
+test_06_station_isolation (test_application.TestAirSightApplication.test_06_station_isolation) ... ok
+test_07_missing_current_pm25 (test_application.TestAirSightApplication.test_07_missing_current_pm25) ... ok
+test_08_invalid_station_rejection (test_application.TestAirSightApplication.test_08_invalid_station_rejection) ... ok
+test_09_invalid_timestamp_rejection (test_application.TestAirSightApplication.test_09_invalid_timestamp_rejection) ... ok
+test_10_unavailable_date_rejection (test_application.TestAirSightApplication.test_10_unavailable_date_rejection) ... ok
+test_11_category_boundaries (test_application.TestAirSightApplication.test_11_category_boundaries) ... ok
+test_12_forecast_output_contract (test_application.TestAirSightApplication.test_12_forecast_output_contract) ... ok
+test_13_actual_outcome_retrieval (test_application.TestAirSightApplication.test_13_actual_outcome_retrieval) ... ok
+test_14_all_supported_stations (test_application.TestAirSightApplication.test_14_all_supported_stations) ... ok
+test_01_correct_units (test_live_data_service.TestLiveDataService.test_01_correct_units) ... ok
+test_02_unicode_micro_equivalence (test_live_data_service.TestLiveDataService.test_02_unicode_micro_equivalence) ... ok
+test_03_incorrect_pollutant_unit (test_live_data_service.TestLiveDataService.test_03_incorrect_pollutant_unit) ... ok
+test_04_incorrect_wind_speed_unit (test_live_data_service.TestLiveDataService.test_04_incorrect_wind_speed_unit) ... ok
+test_05_missing_unit_metadata (test_live_data_service.TestLiveDataService.test_05_missing_unit_metadata) ... ok
+test_06_missing_variable_unit (test_live_data_service.TestLiveDataService.test_06_missing_variable_unit) ... ok
+test_07_invalid_timestamp_unit (test_live_data_service.TestLiveDataService.test_07_invalid_timestamp_unit) ... ok
+test_08_valid_hourly_data (test_live_data_service.TestLiveDataService.test_08_valid_hourly_data) ... ok
+test_09_missing_required_variable (test_live_data_service.TestLiveDataService.test_09_missing_required_variable) ... ok
+test_10_inconsistent_array_length (test_live_data_service.TestLiveDataService.test_10_inconsistent_array_length) ... ok
+test_11_duplicate_timestamps (test_live_data_service.TestLiveDataService.test_11_duplicate_timestamps) ... ok
+test_12_non_hourly_timestamp (test_live_data_service.TestLiveDataService.test_12_non_hourly_timestamp) ... ok
+test_13_invalid_timestamp (test_live_data_service.TestLiveDataService.test_13_invalid_timestamp) ... ok
+test_14_missing_timestamp (test_live_data_service.TestLiveDataService.test_14_missing_timestamp) ... ok
+test_15_timezone_aware_timestamp (test_live_data_service.TestLiveDataService.test_15_timezone_aware_timestamp) ... ok
+test_16_invalid_numerical_value (test_live_data_service.TestLiveDataService.test_16_invalid_numerical_value) ... ok
+test_17_infinite_numerical_value (test_live_data_service.TestLiveDataService.test_17_infinite_numerical_value) ... ok
+test_18_missing_value_preserved (test_live_data_service.TestLiveDataService.test_18_missing_value_preserved) ... ok
+test_19_compass_conversion (test_live_data_service.TestLiveDataService.test_19_compass_conversion) ... ok
+test_20_missing_wind_direction (test_live_data_service.TestLiveDataService.test_20_missing_wind_direction) ... ok
+test_21_invalid_wind_direction (test_live_data_service.TestLiveDataService.test_21_invalid_wind_direction) ... ok
+test_22_complete_window (test_live_data_service.TestLiveDataService.test_22_complete_window) ... ok
+test_23_incomplete_window (test_live_data_service.TestLiveDataService.test_23_incomplete_window) ... ok
+test_24_stale_input_window (test_live_data_service.TestLiveDataService.test_24_stale_input_window) ... ok
+test_25_future_input_window (test_live_data_service.TestLiveDataService.test_25_future_input_window) ... ok
+test_26_empty_window (test_live_data_service.TestLiveDataService.test_26_empty_window) ... ok
+test_27_duplicate_window_timestamp (test_live_data_service.TestLiveDataService.test_27_duplicate_window_timestamp) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 6.361s
+
+OK

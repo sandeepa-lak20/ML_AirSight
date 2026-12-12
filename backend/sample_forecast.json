@@ -1,0 +1,25 @@
+{
+  "station": "Aotizhongxin",
+  "forecast_issuance_time": "2016-06-15T12:00:00",
+  "forecast_target_time": "2016-06-15T13:00:00",
+  "timezone": "Asia/Shanghai",
+  "forecast_horizon_hours": 1,
+  "predicted_category": "Excellent",
+  "predicted_class_id": 0,
+  "class_probabilities": {
+    "Excellent": 0.9959493976999365,
+    "Good": 0.0038159932798283113,
+    "Lightly Polluted": 0.0001284117432239789,
+    "Moderately Polluted": 2.921730204084398e-05,
+    "Heavily Polluted": 2.5180939112420244e-05,
+    "Severely Polluted": 5.1799035858044856e-05
+  },
+  "max_predicted_probability": 0.9959493976999365,
+  "input_quality_warnings": [],
+  "model_id": "M10",
+  "model_name": "Primary CatBoost",
+  "forecast_type": "Next-hour PM2.5 concentration category",
+  "official_aqi": false,
+  "probabilities_calibrated": false,
+  "interpretation_warning": "Model probabilities are uncalibrated. Sudden pollution onset detection is limited. This forecast is not an official AQI or a public health alert."
+}
