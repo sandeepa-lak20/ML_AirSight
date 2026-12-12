@@ -90,7 +90,7 @@ if "live_error" not in st.session_state:
 # 4. APPLICATION HEADER
 # ==================================================
 
-st.title("🌬️ AirSight")
+st.markdown('<h1 style="font-size: 80px;">🌬️ AirSight</h1>', unsafe_allow_html=True)
 
 st.markdown(
     "### Intelligent Next-Hour PM2.5 Category Forecasting"
