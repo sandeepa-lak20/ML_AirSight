@@ -106,7 +106,10 @@ st.caption(
 # 5. SIDEBAR CONTROLS
 # ==================================================
 
-st.sidebar.title("AirSight Controls")
+st.sidebar.markdown(
+    '<h1 style="font-size: 30px;">&#127788;&#65039; AirSight Controls</h1>',
+    unsafe_allow_html=True
+)
 
 mode = st.sidebar.radio(
     "Forecast mode",
@@ -432,7 +435,38 @@ if is_live:
 # 9. FORECAST GENERATION
 # ==================================================
 
+
+if forecast_button:
+    import streamlit.components.v1 as components
+
+    components.html(
+        '''
+        <script>
+        const parentWindow = window.parent;
+
+        if (parentWindow.matchMedia("(max-width: 576px)").matches) {
+            const sidebar = parentWindow.document.querySelector(
+                '[data-testid="stSidebar"][data-collapsed="false"]'
+            );
+
+            if (sidebar) {
+                const closeButton = sidebar.querySelector(
+                    '[data-testid="stSidebarCollapseButton"] button'
+                );
+
+                if (closeButton) {
+                    closeButton.click();
+                }
+            }
+        }
+        </script>
+        ''',
+        height=0,
+        width=0
+    )
+
 if forecast_button or automatic_request:
+
 
     clear_forecast()
 
