@@ -1,0 +1,32 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Development backup files
+*_backup.py
+
+# Editor settings
+.vscode/
+
+# Secrets and credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
+
+# Runtime logs
+*.log
